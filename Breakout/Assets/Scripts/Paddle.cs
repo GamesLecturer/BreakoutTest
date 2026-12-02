@@ -18,7 +18,7 @@ public class Paddle : MonoBehaviour
         transform.Translate(Vector2.right * movement * speed * Time.deltaTime);
 
         Vector3 position = transform.position;
-        position.x = Mathf.Clamp(position.x, -6.5f, 6.5f);
+        position.x = Mathf.Clamp(position.x, -7.5f, 7.5f);
 
         transform.position = position;
     }
